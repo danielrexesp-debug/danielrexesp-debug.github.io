@@ -1,0 +1,1 @@
+window.PULSO={url:'',key:''}
