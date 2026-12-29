@@ -1,1 +1,1 @@
-window.PULSO={url:'',key:''}
+window.PULSO={"url":"https://ttuaczqxpxqkhzxvfvxr.supabase.co","key":"sb_publishable_4SnxtIlb-7meVTmK942D3A_WCaFK70e"};
