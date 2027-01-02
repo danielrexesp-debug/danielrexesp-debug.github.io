@@ -53,3 +53,23 @@
 .studio57 .chat57,.studio57 .card57{overflow-wrap:anywhere}
 .studio57 button:focus-visible,.studio57 summary:focus-visible{outline:2px solid var(--v);outline-offset:2px}
 .studio57 .hero57 button:focus-visible{outline-color:#a7eed6}
+
+.coachLink58{width:100%;margin:2px 0 12px;min-height:48px;background:var(--l);color:var(--v);justify-content:space-between}
+.studio57 .mode58,.food58 .switch58{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border-radius:15px;padding:5px;gap:3px;margin:0 0 12px;border:1px solid var(--line)}
+.studio57 .mode58 button,.food58 .switch58 button{padding:8px 2px;font-size:14px}
+.food58 .switch58{grid-template-columns:repeat(3,minmax(0,1fr));background:var(--bg)}
+.food58{margin:8px 0 18px;font-variant-numeric:tabular-nums}
+.foodhead58{border-radius:19px;background:linear-gradient(116deg,#113937,#255349);padding:20px;color:white;font-size:14px}
+.foodhead58 .head57 span{background:#ffffff15;border-radius:20px;padding:6px 11px;font-size:12px}
+.foodhead58 small{color:#d2f8e4}
+.big58{display:flex;align-items:baseline;gap:6px;font-size:36px;font-weight:750;letter-spacing:-1px;padding:14px 0 3px}
+.big58 small{font-size:16px}
+.pair58,.nutgrid58{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
+.nutgrid58>div,.pair58>div,.dish58{font-size:14px;border-radius:16px;padding:14px;background:var(--bg);line-height:1.55}
+.nutgrid58 progress{height:9px;display:block;margin:7px 0 5px;accent-color:var(--v)}
+.food58 label{display:block;margin:10px 0;min-width:0}
+.food58 .fold58{border-top:1px solid var(--line);margin:10px 0}
+.food58 img{display:block;max-width:100%;max-height:250px;margin:12px auto;border-radius:14px}
+.food58 textarea{width:100%;min-height:160px;color:inherit;background:var(--bg);padding:10px}
+.food58 .dish58 h3{margin:8px 0}.food58 .dish58 p{color:var(--text)}
+@media(max-width:520px){.studio57 .mode58 button,.food58 .switch58 button{font-size:12px}.foodhead58{padding:14px}.foodhead58 .head57 span{font-size:11px}.nutgrid58>div,.pair58>div{font-size:13px;padding:10px}.nutgrid58,.pair58{gap:6px}.food58 select{padding-left:7px}.food58 .head57 button{font-size:13px}}
