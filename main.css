@@ -73,3 +73,24 @@
 .food58 textarea{width:100%;min-height:160px;color:inherit;background:var(--bg);padding:10px}
 .food58 .dish58 h3{margin:8px 0}.food58 .dish58 p{color:var(--text)}
 @media(max-width:520px){.studio57 .mode58 button,.food58 .switch58 button{font-size:12px}.foodhead58{padding:14px}.foodhead58 .head57 span{font-size:11px}.nutgrid58>div,.pair58>div{font-size:13px;padding:10px}.nutgrid58,.pair58{gap:6px}.food58 select{padding-left:7px}.food58 .head57 button{font-size:13px}}
+
+.studio57 .dialog60{padding:18px;border-radius:22px;overflow-wrap:anywhere}
+.dialog60 .head57>h2{letter-spacing:-.5px}
+.dialog60 .reset60{color:var(--v);background:var(--l);padding:6px 12px;font-size:13px}
+.dialog60 .privacy57,.dialog60 .tools60{margin:0;border-bottom:1px solid var(--line)}
+.dialog60 .privacy57 summary,.dialog60 .tools60 summary{color:var(--muted);font-weight:600;padding:11px 0;font-size:13px}
+.welcome60{padding:clamp(12px,4vw,28px) 0 10px}
+.welcome60 h3{font-size:clamp(21px,3.5vw,28px);letter-spacing:-.7px;margin:0 0 6px}
+.welcome60 .prompts57{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.welcome60 button{line-height:1.35;min-height:56px;text-align:left;justify-content:start}
+.dialog60 .scroll60{max-height:clamp(230px,51dvh,650px);overflow-y:auto;scrollbar-width:thin;padding:0 6px 0 0}
+.scroll60 .question57{max-width:88%;width:fit-content;border-radius:18px 18px 5px 18px;margin:16px 0 10px auto;white-space:pre-wrap}
+.scroll60 .answer57{border:0;margin:0;padding:8px 0 14px;font-size:16px;line-height:1.55}
+.scroll60 .answer57>strong{display:inline-flex;align-items:center;gap:7px;font-size:12px}
+.scroll60 .answer57>strong:before{content:"";height:8px;width:8px;border-radius:50%;background:currentColor}
+.compose60{padding-top:10px;border-top:1px solid var(--line)}
+.compose60 .ask57{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;background:var(--bg);padding:7px;border-radius:17px;margin:4px 0 8px}
+.compose60 textarea{font:inherit;line-height:1.4;resize:vertical;background:transparent;color:var(--text);border:0;border-radius:10px;padding:8px;min-width:0}
+.compose60 button{padding:12px 17px}
+.compose60 small{font-size:12px}
+@media(max-width:540px){.studio57 .dialog60{padding:12px}.compose60 button{padding:10px}.dialog60 .scroll60{max-height:45dvh}.welcome60 .prompts57 button:first-child{flex-basis:auto}}
