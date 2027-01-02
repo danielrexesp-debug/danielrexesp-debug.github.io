@@ -136,3 +136,22 @@
 .review62 .item62{border:0;padding:0;background:transparent;flex-wrap:wrap}
 .review62 .panel30{padding:10px}
 @media(max-width:370px){.item62{flex-wrap:wrap;gap:6px}.counter62{margin-left:auto}.nav62 button{font-size:13px}}
+
+/* Nutrição 6.3 */
+.filters63{display:grid;gap:10px;padding:12px;border:1px solid var(--line);border-radius:16px;margin:10px 0 14px}
+.filters63 input,.filters63 select,.filters63 label,.filters63 .two{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+.filters63 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0}
+.filters63 label{font-size:13px;display:grid;gap:5px}
+.filters63 select{padding:9px 6px;font-size:14px}
+.origin63,.found63,.src63{display:block;color:var(--muted);font-size:12px;line-height:1.45}
+.src63{display:grid;gap:6px;margin:8px 0}
+.src63 a{color:inherit;text-decoration:underline}
+.now40 .dish63{display:flow-root;text-align:left;padding:15px;margin:12px 0;overflow-wrap:anywhere}
+.dish63>strong{display:block;font-size:18px;line-height:1.28;margin:4px 0}
+.dish63>small{display:block;margin:3px 0;line-height:1.45}
+.dish63 .amount63{display:flex;align-items:center;gap:10px;justify-content:space-between;clear:both;margin:12px 0;padding:4px;background:var(--bg);border-radius:14px;border:1px solid var(--line)}
+.amount63 button{min-width:44px;min-height:44px;justify-content:center;padding:4px;font-size:22px}
+.dish63 summary{font-weight:650;cursor:pointer;padding:13px 0}
+.dish63 .tools32{margin:10px 0 0}
+.dish63 .kcal63{font-size:18px}
+.dish63 .warn63{font-weight:bold}
