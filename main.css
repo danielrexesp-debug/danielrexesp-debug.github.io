@@ -155,3 +155,5 @@
 .dish63 .tools32{margin:10px 0 0}
 .dish63 .kcal63{font-size:18px}
 .dish63 .warn63{font-weight:bold}
+
+.now40 .pick40.dish63{background:var(--card);color:var(--text);min-height:0}
